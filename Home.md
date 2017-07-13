@@ -5,7 +5,7 @@
 ### Backend functionality
 * Be able to run a server - completed
 * Client be able to access server - completed
-* Be able to have multiple client access server
+* Be able to have multiple clients access server
 * Have a client be able to see who is in IRC
 * Have a client be able to see current chatrooms
 * Have a client be able to start a new chatroom
@@ -18,7 +18,7 @@
 
 ### Frontend functionality
 * Create a GUI for the client in java swing
-* Be able to have a text box for writing messages with send button and viewing message thread in a box above (basic message app look and feel)
+* Be able to have a text box for writing messages with send button and message thread in a box above (basic message app look and feel)
 * Be able to see chatrooms in sidebar next to open messaging thread
 
 
